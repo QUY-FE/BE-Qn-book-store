@@ -2,8 +2,8 @@ const mongoose = require("mongoose");
 const express = require("express");
 const router = express.Router();
 
-const Order =require("../order/order.model");
-const Book = require("../books/book.modal");
+const Order =require("../order/order.model.js");
+const Book = require("../books/book.modal.js");
 
 router.get("/", async (req, res) => {
     try {

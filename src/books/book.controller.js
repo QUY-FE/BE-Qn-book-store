@@ -1,4 +1,4 @@
-const Book = require("./book.modal");
+const Book = require("./book.modal.js");
 
 const create = async (req,res) => {
     try {

@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const Order = require('./order.model');
+const Order = require('./order.model.js');
 const { createAOrder, getOrderByEmail } = require('./order.controller');
 
 router.post("/", createAOrder);

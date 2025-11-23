@@ -1,5 +1,5 @@
 const express = require('express');
-const Book = require('./book.modal');
+const Book = require('./book.modal.js');
 const { create, getAllBook, getSingleBook, update, deleteBook } = require('./book.controller');
 const verifyAdminToken = require('../middleware/VerifyAdminToken');
 const router = express.Router();
